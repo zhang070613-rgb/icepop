@@ -1,0 +1,16 @@
+﻿# deps / build
+node_modules/
+.npm-cache/
+dist/
+*.log
+
+# local / dev
+.env.local
+*.vbs
+preview-*.png
+polish-shots/
+pre-polish-backup-*/
+verify-polish*.mjs
+oatest.mjs
+dev*.log
+icepop-server*.log
